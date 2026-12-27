@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gudwls | 프론트엔드 포트폴리오</title>
+  <link rel="icon" href="images/avatar.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="주 메뉴">
+      <a href="#home" class="logo"><img src="images/avatar.svg" alt="새싹 컴퓨터">gudwls<span>.dev</span></a>
+      <div id="menu">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <button id="theme" aria-label="다크 모드" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg>
+      </button>
+      <button id="hamburger" aria-label="메뉴" aria-controls="menu" aria-expanded="false">☰</button>
+    </nav>
+  </header>
+  <main>
+    <section id="home">
+      <div class="wrap hero">
+        <div>
+          <p class="tag">FRONTEND DEVELOPER</p>
+          <h1>안녕하세요!<br>저는 <span>gudwls</span>예요.</h1>
+          <p class="intro">작은 아이디어를 직접 코드로 옮기며<br>사용하기 편한 웹을 만드는 법을 배우고 있어요.</p>
+          <div class="actions"><a class="btn" href="#projects">프로젝트 보기 <b>↓</b></a><a class="btn secondary" href="#contact">연락하기 <b>↗</b></a></div>
+        </div>
+        <img class="buddy" src="images/buddy.svg" alt="헤드폰을 끼고 풀밭에서 웃고 있는 새싹 컴퓨터">
+      </div>
+    </section>
+    <section id="about" class="wrap block">
+      <h2>About Me</h2>
+      <article class="card profile reveal">
+        <img src="images/avatar.svg" alt="gudwls의 새싹 컴퓨터 프로필 그림">
+        <div><h3>한 번에 한 기능씩, 직접 만들어 봅니다.</h3>
+        <p>버튼을 누르면 화면이 어떻게 바뀌는지 궁금해서 웹 개발을 공부하고 있어요. 요즘은 JavaScript로 데이터를 가져오고, 기다리는 동안이나 오류가 났을 때 어떤 안내를 보여줄지 고민합니다.</p>
+        <a class="link" href="https://github.com/gudwls3805-dev">GitHub @gudwls3805-dev ↗</a></div>
+      </article>
+    </section>
+    <section id="skills" class="wrap block">
+      <h2>Skills</h2>
+      <ul class="grid reveal">
+        <li class="card"><strong>&lt;/&gt;</strong><h3>HTML5</h3><p>시맨틱 태그로 콘텐츠의 구조를 잡고 입력 항목마다 레이블을 연결해요.</p></li>
+        <li class="card"><strong>#</strong><h3>CSS3</h3><p>Flexbox와 Grid로 화면 크기에 따라 자연스럽게 바뀌는 레이아웃을 만들어요.</p></li>
+        <li class="card"><strong>JS</strong><h3>JavaScript</h3><p>클릭과 입력에 반응하고 API에서 받아 온 데이터로 화면을 업데이트해요.</p></li>
+      </ul>
+    </section>
+    <section id="projects" class="wrap block">
+      <h2>Projects</h2>
+      <p>GitHub 공개 저장소 · 최근 업데이트순</p>
+      <div id="filters" role="group" aria-label="언어 선택"></div>
+      <div class="grid" id="repos" aria-live="polite"></div>
+    </section>
+    <section id="contact" class="wrap block">
+      <h2>Contact</h2>
+      <form class="card reveal" novalidate>
+        <label for="name">이름</label>
+        <input id="name" autocomplete="name" required aria-describedby="name-error">
+        <small id="name-error"></small>
+        <label for="email">이메일</label>
+        <input id="email" type="email" autocomplete="email" required aria-describedby="email-error">
+        <small id="email-error"></small>
+        <label for="message">메시지</label>
+        <textarea id="message" rows="5" required aria-describedby="message-error"></textarea>
+        <small id="message-error"></small>
+        <button class="btn" type="submit">제출하기 ↗</button>
+        <p role="status" id="result">연습용 폼으로 실제 이메일은 전송되지 않아요.</p>
+      </form>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 gudwls <a href="https://github.com/gudwls3805-dev">GitHub ↗</a></div></footer>
+  <button id="top" aria-label="맨 위로" hidden>↑</button>
+</body>
+</html>
