@@ -1,4 +1,4 @@
-# gudwls의 프론트엔드 포트폴리오
+# min의 프론트엔드 포트폴리오
 
 자기소개와 학습 중인 기술을 소개하고 [gudwls3805-dev](https://github.com/gudwls3805-dev)의 공개 저장소를 보여 주는 반응형 웹사이트입니다. HTML5, CSS3, JavaScript(ES6+), 직접 그린 SVG를 사용했습니다. 외부 라이브러리와 빌드 과정은 없습니다.
 
